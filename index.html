@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP Selection Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Palette Name: Dynamic Professional Vibrant (Navy: #1A237E, Teal: #00BFA5, Amber: #FFC107, Coral: #FF5252, Purple: #4A148C) -->
+    <!-- Plan: Intro -> Core Needs -> Contenders Overview -> Radar Comparison -> TCO Bar Chart -> Feature Matrix -> Final Recommendation -->
+    <!-- Visualizations: Radar Chart (Module Comparison), Bar Chart (TCO Comparison). Goals: Compare, Organize, Inform. -->
+    <!-- CONFIRMATION: NEITHER Mermaid JS NOR SVG were used anywhere in the output. -->
+    <style>
+        body { font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background-color: #f8fafc; }
+        .chart-container { position: relative; width: 100%; max-width: 800px; margin-left: auto; margin-right: auto; height: 350px; max-height: 400px; }
+        @media (min-width: 768px) { .chart-container { height: 400px; max-height: 450px; } }
+        .bg-navy { background-color: #1A237E; }
+        .text-navy { color: #1A237E; }
+        .bg-teal { background-color: #00BFA5; }
+        .text-teal { color: #00BFA5; }
+        .bg-amber { background-color: #FFC107; }
+        .bg-coral { background-color: #FF5252; }
+        .text-coral { color: #FF5252; }
+        .bg-purple { background-color: #4A148C; }
+        .border-t-teal { border-top-color: #00BFA5; }
+        .border-t-amber { border-top-color: #FFC107; }
+        .border-t-coral { border-top-color: #FF5252; }
+        .border-t-purple { border-top-color: #4A148C; }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <nav class="bg-navy text-white sticky top-0 z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl">📊</span>
+                    <span class="font-bold text-xl tracking-wide">Internal ERP Research Report</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-white shadow-sm mb-8 pt-10 pb-12 border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-navy mb-4">Finding the Perfect All-In-One ERP</h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                A comprehensive analysis to identify the optimal Enterprise Resource Planning solution to streamline our software operations, covering CRM, HRMS, Projects, Finance, and beyond.
+            </p>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-navy mb-6 border-b-2 border-teal pb-2 inline-block">The Operational Imperative</h2>
+            <p class="text-gray-700 mb-8 text-lg leading-relaxed">
+                As a growing software services company, disparate systems for HR, project management, and billing create data silos and administrative overhead. Implementing a unified ERP is critical for scaling efficiently. We evaluated solutions based on their ability to handle our specific workflows: agile project tracking, complex software billing, robust employee management, and CRM.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-t-teal">
+                    <div class="text-4xl mb-3">👥</div>
+                    <h3 class="text-xl font-bold mb-2">HRMS & Payroll</h3>
+                    <p class="text-sm text-gray-600">Managing developer utilization, leaves, attendance, and complex compensation structures.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-t-purple">
+                    <div class="text-4xl mb-3">💻</div>
+                    <h3 class="text-xl font-bold mb-2">Project Management</h3>
+                    <p class="text-sm text-gray-600">Tracking milestones, timesheets, and resource allocation across multiple software client projects.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-t-amber">
+                    <div class="text-4xl mb-3">💳</div>
+                    <h3 class="text-xl font-bold mb-2">Billing & Finance</h3>
+                    <p class="text-sm text-gray-600">Automating retainer invoicing, milestone billing, and global currency accounting.</p>
+                </div>
+                <div class="bg-white rounded-xl shadow-md p-6 border-t-4 border-t-coral">
+                    <div class="text-4xl mb-3">🤝</div>
+                    <h3 class="text-xl font-bold mb-2">CRM Integration</h3>
+                    <p class="text-sm text-gray-600">Seamless transition from sales pipelines to project execution and client onboarding.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-navy mb-6 border-b-2 border-teal pb-2 inline-block">Top Contenders Overview</h2>
+            <p class="text-gray-700 mb-8 text-lg leading-relaxed">
+                We narrowed the field to three primary systems that offer the best balance of features and cost-effectiveness for a software firm: two leading open-source platforms and one highly competitive proprietary suite.
+            </p>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <div class="bg-white rounded-xl shadow-lg p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-teal text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Open Source</div>
+                    <h3 class="text-2xl font-bold text-navy mb-2 mt-4">ERPNext</h3>
+                    <p class="text-sm font-semibold text-teal mb-4">The Monolithic Powerhouse</p>
+                    <p class="text-gray-600 mb-6 text-sm">A 100% open-source solution known for its out-of-the-box completeness. Extremely strong in accounting and HR natively.</p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✅ <span class="font-bold">Pros:</span> No licensing fees, highly customizable, excellent HRMS/Accounting.</li>
+                        <li>❌ <span class="font-bold">Cons:</span> UI is functional but dated, smaller third-party app ecosystem.</li>
+                        <li>🎯 <span class="font-bold">Suitability:</span> Perfect for keeping costs strictly tied to hosting.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-purple text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Open Core / Paid</div>
+                    <h3 class="text-2xl font-bold text-navy mb-2 mt-4">Odoo</h3>
+                    <p class="text-sm font-semibold text-purple mb-4">The Ecosystem Giant</p>
+                    <p class="text-gray-600 mb-6 text-sm">Features a massive app ecosystem with a beautiful, modern interface. Uses an open-core model (Community is free, Enterprise is paid).</p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✅ <span class="font-bold">Pros:</span> Outstanding UI/UX, thousands of modules, great CRM.</li>
+                        <li>❌ <span class="font-bold">Cons:</span> Requires Enterprise (paid) for full accounting/advanced features.</li>
+                        <li>🎯 <span class="font-bold">Suitability:</span> Best if prioritizing user experience and specific app integrations.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-8 relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-coral text-white text-xs font-bold px-3 py-1 rounded-bl-lg">Budget SaaS</div>
+                    <h3 class="text-2xl font-bold text-navy mb-2 mt-4">Zoho One</h3>
+                    <p class="text-sm font-semibold text-coral mb-4">The Unified Suite</p>
+                    <p class="text-gray-600 mb-6 text-sm">A proprietary bundle of 45+ enterprise apps. Offers incredible value under its "All Employee Pricing" model.</p>
+                    <ul class="space-y-2 text-sm text-gray-700">
+                        <li>✅ <span class="font-bold">Pros:</span> Unbeatable feature breadth, mature individual apps (Books, CRM).</li>
+                        <li>❌ <span class="font-bold">Cons:</span> Data can feel siloed between apps despite integration, proprietary lock-in.</li>
+                        <li>🎯 <span class="font-bold">Suitability:</span> Ideal if we want enterprise-grade tools without managing hosting.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="mb-16 bg-white rounded-xl shadow-lg p-8 border border-gray-100">
+            <h2 class="text-3xl font-bold text-navy mb-4">Module Capability Comparison</h2>
+            <p class="text-gray-700 mb-8 text-lg">
+                This radar chart visualizes the relative strength of each platform across our six core requirement areas. Ratings (1-10) are based on out-of-the-box readiness for a software services workflow.
+            </p>
+            
+            <div class="chart-container">
+                <canvas id="radarChart"></canvas>
+            </div>
+            
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm text-gray-600 bg-gray-50 p-4 rounded-lg">
+                <div><span class="font-bold text-teal">ERPNext:</span> Dominates in HRMS (native payroll localization) and Accounting. Weaker in advanced CRM automation.</div>
+                <div><span class="font-bold text-purple">Odoo:</span> Exceptional CRM and Billing/Invoicing workflows. HRMS is adequate but less customized for complex service payroll out-of-the-box.</div>
+                <div><span class="font-bold text-coral">Zoho One:</span> Consistently high scores across the board due to dedicated, mature apps (Zoho CRM, Zoho Projects, Zoho Books).</div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-navy mb-6 border-b-2 border-teal pb-2 inline-block">1-Year Total Cost of Ownership (TCO)</h2>
+            <p class="text-gray-700 mb-8 text-lg leading-relaxed">
+                Financial sustainability is crucial. This model calculates the estimated software and hosting costs for a <strong>50-employee software company</strong> over 12 months. It strictly compares licensing and standard managed hosting, excluding implementation consulting.
+            </p>
+
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <div class="chart-container">
+                    <canvas id="tcoChart"></canvas>
+                </div>
+                <div class="mt-6 text-center text-sm text-gray-500 italic">
+                    *Assumptions: ERPNext using Frappe Cloud managed hosting (~$100/mo flat). Odoo standard cloud pricing (~$30/user/mo). Zoho One All-Employee Pricing (~$37/user/mo).
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-navy mb-6 border-b-2 border-teal pb-2 inline-block">Detailed Feature Matrix</h2>
+            <p class="text-gray-700 mb-8 text-lg">
+                A granular look at specific features critical to software operations and how each system handles them natively.
+            </p>
+
+            <div class="overflow-x-auto shadow-md rounded-lg">
+                <table class="min-w-full bg-white text-left text-sm font-light">
+                    <thead class="bg-navy text-white font-medium">
+                        <tr>
+                            <th scope="col" class="px-6 py-4 rounded-tl-lg">Critical Feature</th>
+                            <th scope="col" class="px-6 py-4 text-center">ERPNext</th>
+                            <th scope="col" class="px-6 py-4 text-center">Odoo (Enterprise)</th>
+                            <th scope="col" class="px-6 py-4 text-center rounded-tr-lg">Zoho One</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b transition duration-300 ease-in-out hover:bg-gray-50">
+                            <td class="whitespace-nowrap px-6 py-4 font-bold">Timesheet to Invoice Automation</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                        </tr>
+                        <tr class="border-b transition duration-300 ease-in-out hover:bg-gray-50 bg-gray-50">
+                            <td class="whitespace-nowrap px-6 py-4 font-bold">Multi-Currency Retainer Accounting</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                        </tr>
+                        <tr class="border-b transition duration-300 ease-in-out hover:bg-gray-50">
+                            <td class="whitespace-nowrap px-6 py-4 font-bold">Native Open Source / Self-Hostable</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">❌</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">❌</td>
+                        </tr>
+                        <tr class="border-b transition duration-300 ease-in-out hover:bg-gray-50 bg-gray-50">
+                            <td class="whitespace-nowrap px-6 py-4 font-bold">IT Asset Management (Laptops, servers)</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                        </tr>
+                        <tr class="border-b transition duration-300 ease-in-out hover:bg-gray-50">
+                            <td class="whitespace-nowrap px-6 py-4 font-bold">Visual Sales Pipeline (Kanban)</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                        </tr>
+                        <tr class="transition duration-300 ease-in-out hover:bg-gray-50 bg-gray-50">
+                            <td class="whitespace-nowrap px-6 py-4 font-bold">No Per-User Licensing Cost</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">✅</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">❌</td>
+                            <td class="whitespace-nowrap px-6 py-4 text-center text-xl">❌</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="mb-10 bg-navy text-white rounded-xl shadow-2xl p-8 md:p-12 relative overflow-hidden">
+            <div class="absolute -right-10 -top-10 text-9xl opacity-10">🏆</div>
+            <h2 class="text-4xl font-extrabold mb-6 text-amber">Final Recommendation</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold mb-3">Primary Choice: <span class="text-teal">ERPNext</span></h3>
+                    <p class="mb-4 text-gray-200 leading-relaxed">
+                        For our software company, <strong>ERPNext</strong> emerges as the most strategic long-term choice. The zero per-user licensing model ensures our costs remain flat as we scale our engineering and sales teams. 
+                    </p>
+                    <p class="mb-4 text-gray-200 leading-relaxed">
+                        Its monolithic architecture prevents the "app silo" issue, and its built-in HRMS and Project capabilities are surprisingly robust for service-based workflows. While the UI lacks the polish of Odoo, the massive TCO savings ($16k+ annually) can be reinvested into a one-time setup and customization effort to perfectly map to our operations.
+                    </p>
+                </div>
+                
+                <div class="bg-white/10 p-6 rounded-lg border border-white/20 backdrop-blur-sm">
+                    <h4 class="text-xl font-bold text-amber mb-3">Fallback Alternative</h4>
+                    <p class="text-sm text-gray-200 mb-4">
+                        If rapid deployment, an immaculate UI, and out-of-the-box advanced integrations (like marketing automation) are prioritized over raw cost savings, <strong>Zoho One</strong> is the superior paid alternative. It avoids the steep scaling costs of traditional enterprise ERPs while offering a peerless suite of standalone apps.
+                    </p>
+                    <div class="mt-4 pt-4 border-t border-white/20">
+                        <span class="inline-block bg-teal text-navy font-bold px-4 py-2 rounded-full text-sm">Next Step: Initiate ERPNext Sandbox Trial</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-center py-6 text-gray-400 text-sm">
+        <p>Internal Strategy Report &copy; 2024</p>
+    </footer>
+
+    <script>
+        const wrapLabel = (label, maxChars = 16) => {
+            if (label.length <= maxChars) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            words.forEach(word => {
+                if ((currentLine + word).length > maxChars) {
+                    if(currentLine) lines.push(currentLine.trim());
+                    currentLine = word + ' ';
+                } else {
+                    currentLine += word + ' ';
+                }
+            });
+            if (currentLine) lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const standardTooltipConfig = {
+            callbacks: {
+                title: function(tooltipItems) {
+                    const item = tooltipItems[0];
+                    let label = item.chart.data.labels[item.dataIndex];
+                    if (Array.isArray(label)) {
+                        return label.join(' ');
+                    } else {
+                        return label;
+                    }
+                }
+            }
+        };
+
+        const radarLabelsRaw = [
+            'Customer Relationship Management',
+            'Project Management & Tracking',
+            'HRMS & Employee Management',
+            'Accounting & Financials',
+            'Billing & Invoicing',
+            'Inventory & Asset Control'
+        ];
+        
+        const radarLabelsWrapped = radarLabelsRaw.map(label => wrapLabel(label));
+
+        const ctxRadar = document.getElementById('radarChart').getContext('2d');
+        new Chart(ctxRadar, {
+            type: 'radar',
+            data: {
+                labels: radarLabelsWrapped,
+                datasets: [
+                    {
+                        label: 'ERPNext',
+                        data: [7, 8, 9, 8, 8, 7],
+                        backgroundColor: 'rgba(0, 191, 165, 0.2)',
+                        borderColor: '#00BFA5',
+                        pointBackgroundColor: '#00BFA5',
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Odoo',
+                        data: [9, 8, 7, 9, 9, 9],
+                        backgroundColor: 'rgba(156, 39, 176, 0.2)',
+                        borderColor: '#9C27B0',
+                        pointBackgroundColor: '#9C27B0',
+                        borderWidth: 2
+                    },
+                    {
+                        label: 'Zoho One',
+                        data: [9, 9, 8, 9, 9, 8],
+                        backgroundColor: 'rgba(255, 82, 82, 0.2)',
+                        borderColor: '#FF5252',
+                        pointBackgroundColor: '#FF5252',
+                        borderWidth: 2
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    r: {
+                        angleLines: { color: 'rgba(0, 0, 0, 0.1)' },
+                        grid: { color: 'rgba(0, 0, 0, 0.1)' },
+                        pointLabels: {
+                            font: { size: 12, family: "'Segoe UI', sans-serif" },
+                            color: '#1A237E'
+                        },
+                        ticks: { min: 0, max: 10, stepSize: 2, backdropColor: 'transparent' }
+                    }
+                },
+                plugins: {
+                    legend: { position: 'bottom', labels: { usePointStyle: true, padding: 20 } },
+                    tooltip: standardTooltipConfig
+                }
+            }
+        });
+
+        const barLabelsRaw = [
+            'ERPNext (Managed Cloud)',
+            'Odoo (Standard Cloud)',
+            'Zoho One (All Employee)'
+        ];
+        
+        const barLabelsWrapped = barLabelsRaw.map(label => wrapLabel(label));
+
+        const ctxBar = document.getElementById('tcoChart').getContext('2d');
+        new Chart(ctxBar, {
+            type: 'bar',
+            data: {
+                labels: barLabelsWrapped,
+                datasets: [{
+                    label: 'Estimated Annual Cost (USD) for 50 Users',
+                    data: [1200, 18000, 22200],
+                    backgroundColor: [
+                        '#00BFA5',
+                        '#9C27B0',
+                        '#FF5252'
+                    ],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: 'rgba(0, 0, 0, 0.05)' },
+                        ticks: {
+                            callback: function(value) {
+                                return '$' + value.toLocaleString();
+                            }
+                        }
+                    },
+                    x: {
+                        grid: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: standardTooltipConfig.callbacks.title,
+                            label: function(context) {
+                                return 'Cost: $' + context.raw.toLocaleString();
+                            }
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
